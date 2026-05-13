@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body{
+     background-color: black;
+}
+
+.sec_inicio{
+    background: url(pizzaria.webp) center/cover no-repeat;
+     height: 100vh;
+
+}
+
+.atalhos{
+    color: aliceblue;
+    display: flex;   
+    align-items: center;        /* alinha verticalmente os itens */
+    justify-content: space-between; /* espaça título e nav nas extremidades */
+    gap: 1rem;                  /* espaço entre itens se houver mais de dois */
+    padding: 0 10px;
+    width: 100%;
+    background-color: black;
+    
+}
+
+.title{
+    padding: 10px;
+    text-align: left;
+    font-size: 20px;
+    color: inherit;
+}
+
+.nav{
+     display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    text-align: center
+
+}
+
+
+
+
+
+.descricao{
+    color: aliceblue;
+}
